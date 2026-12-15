@@ -1,13 +1,11 @@
 const header = document.querySelector("[data-header]");
 const nav = document.querySelector("[data-nav]");
 const navToggle = document.querySelector("[data-nav-toggle]");
-const year = document.querySelector("[data-year]");
 
 const updateHeader = () => {
   header.classList.toggle("is-scrolled", window.scrollY > 16);
 };
 
-year.textContent = new Date().getFullYear();
 updateHeader();
 
 window.addEventListener("scroll", updateHeader, { passive: true });

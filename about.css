@@ -1,0 +1,189 @@
+html:has(.page-about) {
+  color-scheme: light;
+  background: #faf8f2;
+}
+
+.page-about {
+  --about-paper: #faf8f2;
+  --about-ink: #26372d;
+  --about-body: #36453a;
+  --about-muted: #52624f;
+  --about-rule: #9b9e82;
+  --about-gutter: clamp(1.375rem, 6vw, 4rem);
+  --about-header-pad: .75rem;
+  --about-header-height: calc(var(--logo-width) * .9368421053 + 2 * var(--about-header-pad));
+  color-scheme: light;
+  color: var(--about-ink);
+  background: var(--about-paper);
+  font-family: var(--font-zh);
+  overflow-x: clip;
+}
+
+.page-about > .site-header {
+  position: sticky;
+  z-index: 3;
+  top: 0;
+  left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: var(--about-header-pad) var(--edge);
+  background: var(--drawer-color);
+}
+
+.page-about .about-menu-toggle {
+  position: static;
+  min-width: 0;
+  gap: .625rem;
+  padding: 0 .875rem;
+  border: 1px solid #ffffff80;
+  border-radius: 2rem;
+}
+
+.page-about .about-menu-toggle .menu-icon {
+  flex-basis: 1.375rem;
+  width: 1.375rem;
+  height: 1.375rem;
+}
+
+.page-about .fallback-nav a:focus-visible {
+  outline-color: var(--about-ink);
+}
+
+@media (max-width: 25rem) {
+  .page-about > .site-header { gap: .375rem; }
+  .page-about .about-menu-toggle {
+    gap: .35rem;
+    padding-inline: .5rem;
+  }
+}
+
+@media (max-width: 24rem) {
+  .page-about .about-menu-toggle {
+    flex: 0 0 2.75rem;
+    justify-content: center;
+    padding-inline: 0;
+  }
+
+  .about-menu-label { display: none; }
+}
+
+@media (max-width: 21rem) {
+  .page-about > .site-header {
+    gap: .25rem;
+    padding-inline: clamp(0px, calc((100% - 300px) / 2), .5rem);
+  }
+}
+
+.about-chapter {
+  scroll-margin-top: var(--about-header-height);
+  background: var(--about-paper);
+}
+
+.about-expertise { background: #f3f6ef; }
+.about-vision { background: #fcfaf4; }
+
+.about-image {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: #e9eef0;
+}
+
+.about-image-expertise { background: #eaf0e5; }
+.about-image-vision {
+  --about-image-position: 44%;
+  background: #f0eee3;
+}
+
+.about-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center var(--about-image-position, 50%);
+}
+
+.about-copy {
+  width: min(calc(100% - 2 * var(--about-gutter)), 43rem);
+  margin-inline: auto;
+  padding-block: clamp(2.75rem, 5vw, 4.75rem) clamp(3.75rem, 7vw, 6.75rem);
+}
+
+.about-title {
+  margin: 0 0 1.5rem;
+  color: var(--about-muted);
+  font: 400 .875rem/1.5 var(--font-zh);
+  letter-spacing: .15em;
+  text-shadow: none;
+}
+
+.about-kicker {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin: 0 0 1rem;
+  color: var(--about-muted);
+  font: 400 .75rem/1.4 var(--font-en);
+  letter-spacing: .2em;
+}
+
+.about-kicker::before {
+  width: 1.875rem;
+  height: 1px;
+  background: var(--about-rule);
+  content: "";
+}
+
+.about-copy h2 {
+  margin: 0 0 1.625rem;
+  font-size: clamp(1.65rem, 4.2vw, 3.125rem);
+  font-weight: 600;
+  line-height: 1.32;
+  text-wrap: balance;
+}
+
+.about-story h2 span {
+  display: inline-block;
+  max-inline-size: 100%;
+}
+
+.about-prose {
+  color: var(--about-body);
+  font-size: clamp(1rem, .94rem + .18vw, 1.125rem);
+  line-height: 1.95;
+  line-break: strict;
+  text-align: justify;
+  text-align-last: start;
+  text-justify: inter-character;
+}
+
+.about-prose p { margin: 0; }
+.about-prose p + p { margin-top: 1.125rem; }
+
+.page-about .fallback-nav {
+  position: static;
+  padding: 1rem var(--edge);
+  border-top: 1px solid var(--about-rule);
+}
+
+@media (min-width: 42rem) {
+  .about-image {
+    height: clamp(20rem, 51svh, 36rem);
+    aspect-ratio: auto;
+  }
+}
+
+@media (min-width: 56rem) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .about-image img {
+      animation: about-image-scroll linear both;
+      animation-timeline: view();
+    }
+
+    @keyframes about-image-scroll {
+      from { object-position: center calc(var(--about-image-position, 50%) - 4%); }
+      to { object-position: center calc(var(--about-image-position, 50%) + 4%); }
+    }
+  }
+}

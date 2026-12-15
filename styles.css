@@ -72,6 +72,12 @@ button[hidden] { display: none; }
   height: 100svh;
   min-height: 32rem;
 }
+.hero > .menu-toggle {
+  position: absolute;
+  top: calc(100vh - var(--menu-bottom) - 48px);
+  top: calc(100svh - var(--menu-bottom) - 48px);
+  bottom: auto;
+}
 .hero-image, .hero-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hero-image { z-index: -2; display: block; object-fit: cover; object-position: left center; }
 .hero-shade {

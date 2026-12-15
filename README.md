@@ -6,7 +6,7 @@ Static company website served at https://yenkawaaromatics.com/ with GitHub Pages
 - Navigation: bottom-left menu button opens a native modal drawer. Escape, the close button and the background outside the drawer close it.
 - The drawer has five approved categories: About Us, Personal Care Fragrances, Essential Oils, Personal Care Ingredients and Contact Us. About Us opens about.html. Contact Us links to the company information footer on studio.html.
 - The three product categories each have a clearly labelled content-in-preparation page until product content is provided.
-- All six pages show the company information and copyright in a footer styled by footer.css.
+- The five inner pages show company information and copyright in a footer styled by footer.css.
 - The hero is a local, original AI-generated image selected during the design review. The logo remains the original asset.
 
 Desktop typography uses Verdana: YENKAWA 32pt bold, AROMATICS 26pt regular, and the slogan 36pt regular. The wordmark grid places AROMATICS directly under the N in YENKAWA. Smaller viewports use proportional responsive sizes.

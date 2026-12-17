@@ -9,7 +9,8 @@
     <title>關於元川 | YenKawa Aromatics</title>
     <link rel="canonical" href="https://yenkawaaromatics.com/about.html">
     <link rel="stylesheet" href="styles.css?v=20261124-menu">
-    <link rel="stylesheet" href="about.css?v=green-header">
+    <link rel="stylesheet" href="about.css?v=floral-scroll">
+    <script src="about.js?v=floral-scroll" defer></script>
     <script src="script.js?v=20261124-menu" defer></script>
     <link rel="stylesheet" href="footer.css?v=contact-columns">
   </head>
@@ -29,14 +30,16 @@
     </header>
 
     <main class="about" id="top">
+      <h1 class="visually-hidden">關於元川</h1>
       <section class="about-chapter about-story" id="our-story" aria-labelledby="story-heading">
         <div class="about-image">
-          <img src="assets/about-story.webp?v=light-botanicals"
-            srcset="assets/about-story-small.webp?v=light-botanicals 768w, assets/about-story.webp?v=light-botanicals 1536w"
-            width="1536" height="1024" alt="白色與藍白漸層的蝴蝶蘭" fetchpriority="high">
+          <picture>
+            <source media="(max-width: 560px) and (orientation: portrait)" srcset="assets/about-story-small.webp?v=floral-scroll" width="820" height="1024">
+            <img src="assets/about-story.webp?v=floral-scroll" width="1536" height="1024"
+              alt="白色與藍白漸層的蝴蝶蘭" fetchpriority="high">
+          </picture>
         </div>
         <div class="about-copy">
-          <h1 class="about-title">關於元川</h1>
           <p class="about-kicker" lang="en">OUR STORY</p>
           <h2 id="story-heading"><span>始於1988，</span><span>深耕香料、原料產業</span></h2>
           <div class="about-prose">
@@ -48,10 +51,12 @@
       </section>
 
       <section class="about-chapter about-expertise" id="our-expertise" aria-labelledby="expertise-heading">
-        <div class="about-image about-image-expertise">
-          <img src="assets/about-expertise.webp?v=light-botanicals"
-            srcset="assets/about-expertise-small.webp?v=light-botanicals 768w, assets/about-expertise.webp?v=light-botanicals 1536w"
-            width="1536" height="1024" alt="枝頭盛開的白色文旦花" loading="lazy" decoding="async" fetchpriority="low">
+        <div class="about-image">
+          <picture>
+            <source media="(max-width: 560px) and (orientation: portrait)" srcset="assets/about-expertise-small.webp?v=floral-scroll" width="820" height="1024">
+            <img src="assets/about-expertise.webp?v=floral-scroll" width="1536" height="1024"
+              alt="枝頭盛開的白色文旦花" loading="lazy" decoding="async">
+          </picture>
         </div>
         <div class="about-copy">
           <p class="about-kicker" lang="en">OUR EXPERTISE</p>
@@ -64,10 +69,12 @@
       </section>
 
       <section class="about-chapter about-vision" id="our-vision" aria-labelledby="vision-heading">
-        <div class="about-image about-image-vision">
-          <img src="assets/about-vision.webp?v=light-botanicals"
-            srcset="assets/about-vision-small.webp?v=light-botanicals 768w, assets/about-vision.webp?v=light-botanicals 1536w"
-            width="1536" height="1024" alt="台灣原生種單瓣梔子花" loading="lazy" decoding="async" fetchpriority="low">
+        <div class="about-image">
+          <picture>
+            <source media="(max-width: 560px) and (orientation: portrait)" srcset="assets/about-vision-small.webp?v=floral-scroll" width="820" height="1024">
+            <img src="assets/about-vision.webp?v=floral-scroll" width="1536" height="1024"
+              alt="台灣原生種單瓣梔子花" loading="lazy" decoding="async">
+          </picture>
         </div>
         <div class="about-copy">
           <p class="about-kicker" lang="en">OUR VISION</p>
@@ -76,6 +83,13 @@
             <p>為提供客戶更多元、新穎且具競爭力的產品，元川持續深耕香料與原料領域，精進配方研發與香精調配能力，並將客戶需求化為前進的動力。</p>
             <p>我們期許透過專業、創新與長期耕耘，為客戶創造更多產品價值，持續累積市場的信任與支持。</p>
           </div>
+        </div>
+        <div class="about-image about-finale" aria-hidden="true">
+          <picture>
+            <source media="(max-width: 560px) and (orientation: portrait)" srcset="assets/about-vision-small.webp?v=floral-scroll" width="820" height="1024">
+            <img src="assets/about-vision.webp?v=floral-scroll" width="1536" height="1024"
+              alt="" loading="lazy" decoding="async">
+          </picture>
         </div>
       </section>
     </main>
